@@ -1,22 +1,348 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyek Tailwind</title>
+  <title>Kurogane Creative — Undangan Pernikahan Digital</title>
   <link rel="stylesheet" href="./public/out.css" />
 </head>
-<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center p-6">
+<body class="bg-[#f4f3f6] text-[#2b2a33] antialiased selection:bg-[#7c6f8c]/20">
 
-  <div class="max-w-md w-full bg-slate-800 rounded-2xl p-8 shadow-xl border border-slate-700">
-    <h1 class="text-2xl font-bold text-sky-400">Halo, Tailwind!</h1>
-    <p class="mt-2 text-slate-300 text-sm">
-      Halaman ini pakai Tailwind CSS standalone CLI dan langsung siap push ke GitHub.
-    </p>
-    <button class="mt-6 w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold py-2.5 rounded-lg transition">
-      Mulai Sekarang
-    </button>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 lg:px-8">
+      <a href="#" class="flex items-center gap-2.5 text-slate-800">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-slate-300 bg-slate-50 font-serif text-xl font-bold tracking-tighter text-slate-700">
+          K
+        </span>
+        <span class="font-serif text-lg font-medium tracking-tight md:text-xl">
+          Kurogane Creative
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden items-center gap-8 text-sm text-slate-600 md:flex">
+        <a href="#beranda" class="hover:text-slate-900 transition">Beranda</a>
+        <a href="#katalog" class="hover:text-slate-900 transition">Katalog</a>
+        <a href="#tentang" class="hover:text-slate-900 transition">Tentang</a>
+        <a href="#kontak" class="hover:text-slate-900 transition">Kontak</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="menuBtn"
+        type="button"
+        aria-label="Buka menu"
+        class="inline-flex items-center justify-center rounded-lg border border-slate-300 p-2 text-slate-700 hover:bg-slate-100 md:hidden cursor-pointer"
+      >
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+      <nav class="flex flex-col gap-2 text-sm text-slate-700">
+        <a href="#beranda" class="rounded-lg px-2 py-2 hover:bg-slate-100">Beranda</a>
+        <a href="#katalog" class="rounded-lg px-2 py-2 hover:bg-slate-100">Katalog</a>
+        <a href="#tentang" class="rounded-lg px-2 py-2 hover:bg-slate-100">Tentang</a>
+        <a href="#kontak" class="rounded-lg px-2 py-2 hover:bg-slate-100">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-b from-white via-[#f7f5fa] to-[#ebe7f0]">
+      <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-12 md:py-16 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-20">
+        <div class="text-center lg:col-span-5 lg:text-left">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.26em] text-slate-500">
+            Digital Wedding Invitation
+          </p>
+          <h1 class="mt-3 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-slate-800 sm:text-5xl lg:text-[3.5rem]">
+            Kurogane<br />Creative
+          </h1>
+          <p class="mt-4 font-serif text-lg italic leading-relaxed text-slate-600 md:text-xl">
+            Undangan Pernikahan Digital<br class="hidden sm:inline" /> dengan Desain Elegan &amp; Modern
+          </p>
+          <div class="mt-7 flex justify-center lg:justify-start">
+            <a
+              href="#katalog"
+              class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#7e718d] to-[#685c77] px-7 py-3 text-sm font-medium text-white shadow-md shadow-[#685c77]/20 hover:opacity-95 transition"
+            >
+              Lihat Katalog <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Mockup Phones -->
+        <div class="lg:col-span-7">
+          <div class="mx-auto flex max-w-xl items-center justify-center gap-3 sm:gap-5">
+            <!-- Phone 1 -->
+            <div class="w-1/2 max-w-[230px] -rotate-2 rounded-[2rem] border-[6px] border-slate-800 bg-white p-3 shadow-xl">
+              <div class="flex h-64 flex-col items-center justify-center rounded-[1.4rem] border border-slate-200 bg-gradient-to-b from-white to-slate-50 p-4 text-center sm:h-72">
+                <p class="font-serif text-2xl leading-none text-slate-700">A<span class="mx-0.5 text-base">/</span>R</p>
+                <p class="mt-5 font-serif text-xs italic text-slate-500">The Wedding Of</p>
+                <p class="mt-1 font-serif text-base font-medium text-slate-800">Angga &amp; Rara</p>
+                <p class="mt-2 text-[11px] tracking-widest text-slate-500">12 . 10 . 2025</p>
+                <span class="mt-6 rounded-full border border-slate-300 px-3.5 py-1 text-[10px] text-slate-600">
+                  Buka Undangan
+                </span>
+              </div>
+            </div>
+
+            <!-- Phone 2 -->
+            <div class="mt-6 w-1/2 max-w-[230px] rotate-2 rounded-[2rem] border-[6px] border-slate-800 bg-white p-3 shadow-xl">
+              <div class="flex h-64 flex-col justify-between rounded-[1.4rem] border border-slate-200 bg-white p-4 text-center sm:h-72">
+                <div>
+                  <p class="font-serif text-[11px] italic text-slate-500">The Wedding Of</p>
+                  <p class="mt-0.5 font-serif text-sm font-medium text-slate-800">Angga &amp; Rara</p>
+                  <p class="mt-2 text-[10px] leading-relaxed text-slate-500">
+                    Dengan segala kerendahan hati, kami mengundang Bapak/Ibu untuk menghadiri resepsi kami.
+                  </p>
+                </div>
+                <div class="rounded-xl bg-slate-50 p-2.5 border border-slate-100">
+                  <p class="text-[10px] text-slate-400">Minggu</p>
+                  <p class="font-serif text-xs font-medium text-slate-700">12 Oktober 2025</p>
+                </div>
+                <span class="rounded-full bg-slate-800 py-1.5 text-[10px] font-medium text-white">
+                  Buka Undangan
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog (Grid 2x2 di Desktop, 1 kolom di Mobile) -->
+    <section id="katalog" class="mx-auto max-w-6xl px-4 py-12 md:py-16 lg:px-8">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
+
+        <!-- Card 1: Elegant Silver -->
+        <article class="flex flex-col rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm sm:p-6">
+          <h2 class="flex items-center justify-center gap-2 font-serif text-lg font-medium text-slate-800 md:text-xl">
+            <span class="text-slate-400">✦</span> Elegant Silver
+          </h2>
+          <div class="mt-5 grid grid-cols-2 gap-3">
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-slate-50 px-2 py-6 text-center">
+              <p class="font-serif text-xl text-slate-700">A/R</p>
+              <p class="mt-3 font-serif text-[11px] italic text-slate-500">The Wedding Of</p>
+              <p class="font-serif text-xs font-medium text-slate-800">Angga &amp; Rara</p>
+              <p class="mt-1 text-[10px] text-slate-500">12 . 10 . 2025</p>
+            </div>
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-slate-100 px-3 py-6 text-center">
+              <p class="font-serif text-xs italic leading-relaxed text-slate-700">
+                “Bersama dalam cinta, menuju selamanya.”
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 text-center">
+            <button
+              type="button"
+              data-theme="Elegant Silver"
+              data-price="Rp 250.000"
+              class="preview-btn inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 transition cursor-pointer"
+            >
+              <span>◎</span> Lihat Desain
+            </button>
+            <p class="mt-3 font-serif text-xl font-semibold text-slate-800 md:text-2xl">Rp 250.000</p>
+          </div>
+        </article>
+
+        <!-- Card 2: Romantic Blossom -->
+        <article class="flex flex-col rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm sm:p-6">
+          <h2 class="flex items-center justify-center gap-2 font-serif text-lg font-medium text-slate-800 md:text-xl">
+            <span class="text-rose-300">✿</span> Romantic Blossom
+          </h2>
+          <div class="mt-5 grid grid-cols-2 gap-3">
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-rose-50/70 px-2 py-6 text-center">
+              <p class="font-serif text-xl text-rose-900/80">A/R</p>
+              <p class="mt-3 font-serif text-[11px] italic text-slate-500">The Wedding Of</p>
+              <p class="font-serif text-xs font-medium text-slate-800">Angga &amp; Rara</p>
+              <p class="mt-1 text-[10px] text-slate-500">12 . 10 . 2025</p>
+            </div>
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-white px-2 py-6 text-center">
+              <p class="font-serif text-[11px] uppercase tracking-wider text-rose-400">Save The Date</p>
+              <p class="mt-2 text-[10px] text-slate-500">Minggu, 12 Oktober 2025</p>
+              <div class="mt-3 flex gap-1.5 text-[10px] font-semibold text-slate-700">
+                <span class="rounded bg-rose-50 px-1.5 py-1">00</span>
+                <span class="rounded bg-rose-50 px-1.5 py-1">00</span>
+                <span class="rounded bg-rose-50 px-1.5 py-1">00</span>
+              </div>
+              <span class="mt-3 rounded-full bg-rose-900/80 px-3 py-1 text-[9px] text-white">Buka Undangan</span>
+            </div>
+          </div>
+          <div class="mt-5 text-center">
+            <button
+              type="button"
+              data-theme="Romantic Blossom"
+              data-price="Rp 250.000"
+              class="preview-btn inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 transition cursor-pointer"
+            >
+              <span>◎</span> Lihat Desain
+            </button>
+            <p class="mt-3 font-serif text-xl font-semibold text-slate-800 md:text-2xl">Rp 250.000</p>
+          </div>
+        </article>
+
+        <!-- Card 3: Royal Elegance -->
+        <article class="flex flex-col rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm sm:p-6">
+          <h2 class="flex items-center justify-center gap-2 font-serif text-lg font-medium text-slate-800 md:text-xl">
+            <span class="text-amber-500">♛</span> Royal Elegance
+          </h2>
+          <div class="mt-5 grid grid-cols-2 gap-3">
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-amber-50/50 px-2 py-6 text-center">
+              <p class="font-serif text-xl text-amber-900/80">A/R</p>
+              <p class="mt-3 font-serif text-[11px] italic text-slate-500">The Wedding Of</p>
+              <p class="font-serif text-xs font-medium text-slate-800">Angga &amp; Rara</p>
+              <p class="mt-1 text-[10px] text-slate-500">12 . 10 . 2025</p>
+            </div>
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-[#faf7f2] px-3 py-6 text-center">
+              <p class="font-serif text-xs italic leading-relaxed text-amber-950/80">
+                “Cinta adalah awal dari segala kebahagiaan.”
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 text-center">
+            <button
+              type="button"
+              data-theme="Royal Elegance"
+              data-price="Rp 250.000"
+              class="preview-btn inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 transition cursor-pointer"
+            >
+              <span>◎</span> Lihat Desain
+            </button>
+            <p class="mt-3 font-serif text-xl font-semibold text-slate-800 md:text-2xl">Rp 250.000</p>
+          </div>
+        </article>
+
+        <!-- Card 4: Modern Minimalis -->
+        <article class="flex flex-col rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm sm:p-6">
+          <h2 class="flex items-center justify-center gap-2 font-serif text-lg font-medium text-slate-800 md:text-xl">
+            <span class="text-slate-500">✦</span> Modern Minimalis
+          </h2>
+          <div class="mt-5 grid grid-cols-2 gap-3">
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-white px-2 py-6 text-center">
+              <p class="font-serif text-xl text-slate-800">A/R</p>
+              <p class="mt-3 font-serif text-[11px] italic text-slate-500">The Wedding Of</p>
+              <p class="font-serif text-xs font-medium text-slate-800">Angga &amp; Rara</p>
+              <p class="mt-1 text-[10px] text-slate-500">12 . 10 . 2025</p>
+            </div>
+            <div class="flex flex-col items-center justify-center rounded-2xl border-4 border-slate-800 bg-slate-50 px-3 py-6 text-center">
+              <p class="font-serif text-xs leading-relaxed text-slate-700">
+                Kami mengundang Anda untuk hadir di hari bahagia kami.
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 text-center">
+            <button
+              type="button"
+              data-theme="Modern Minimalis"
+              data-price="Rp 250.000"
+              class="preview-btn inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 transition cursor-pointer"
+            >
+              <span>◎</span> Lihat Desain
+            </button>
+            <p class="mt-3 font-serif text-xl font-semibold text-slate-800 md:text-2xl">Rp 250.000</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Tentang Singkat -->
+    <section id="tentang" class="border-t border-slate-200 bg-white/70 py-12">
+      <div class="mx-auto max-w-4xl px-4 text-center lg:px-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">Tentang Kurogane Creative</p>
+        <p class="mt-3 font-serif text-lg italic text-slate-700 md:text-xl">
+          Wujudkan momen spesial Anda dengan sentuhan desain terbaik dari kami.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="kontak" class="border-t border-slate-200 bg-[#efedf3] py-6">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:text-left lg:px-8">
+      <div class="flex items-center gap-2.5 text-slate-800">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded border border-slate-300 bg-white font-serif text-lg font-bold text-slate-700">
+          K
+        </span>
+        <span class="font-serif text-base font-medium">Kurogane Creative</span>
+      </div>
+
+      <p class="font-serif text-xs italic text-slate-600 sm:text-sm">
+        Wujudkan momen spesial Anda dengan sentuhan desain terbaik dari kami.
+      </p>
+
+      <div class="flex items-center gap-2.5 text-slate-700">
+        <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" aria-label="WhatsApp" class="rounded-full border border-slate-300 bg-white px-2.5 py-1 text-xs hover:bg-slate-50">WA</a>
+        <a href="#" aria-label="Instagram" class="rounded-full border border-slate-300 bg-white px-2.5 py-1 text-xs hover:bg-slate-50">IG</a>
+        <a href="#" aria-label="TikTok" class="rounded-full border border-slate-300 bg-white px-2.5 py-1 text-xs hover:bg-slate-50">TT</a>
+        <a href="#" aria-label="YouTube" class="rounded-full border border-slate-300 bg-white px-2.5 py-1 text-xs hover:bg-slate-50">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Preview Desain -->
+  <div id="previewModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs">
+    <div class="w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl">
+      <div class="flex items-start justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-slate-400">Preview Tema</p>
+          <h3 id="modalTitle" class="mt-1 font-serif text-2xl font-semibold text-slate-800">Elegant Silver</h3>
+        </div>
+        <button id="closeModal" type="button" class="rounded-lg px-2 py-1 text-sm text-slate-500 hover:bg-slate-100 cursor-pointer">
+          ✕
+        </button>
+      </div>
+      <p id="modalPrice" class="mt-3 font-serif text-lg font-medium text-[#685c77]">Rp 250.000</p>
+      <p class="mt-2 text-sm text-slate-600">
+        Sudah termasuk nama tamu otomatis, RSVP, galeri foto, dan peta lokasi.
+      </p>
+      <div class="mt-6 flex gap-3">
+        <a id="waOrderBtn" href="#" target="_blank" rel="noopener" class="flex-1 rounded-full bg-[#685c77] py-2.5 text-center text-sm font-medium text-white hover:opacity-95">
+          Pesan via WhatsApp
+        </a>
+        <button id="closeModalSecondary" type="button" class="rounded-full border border-slate-300 px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-50 cursor-pointer">
+          Tutup
+        </button>
+      </div>
+    </div>
   </div>
 
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    const modal = document.getElementById('previewModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalPrice = document.getElementById('modalPrice');
+    const waOrderBtn = document.getElementById('waOrderBtn');
+    const closeModal = document.getElementById('closeModal');
+    const closeModalSecondary = document.getElementById('closeModalSecondary');
+
+    document.querySelectorAll('.preview-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const theme = btn.dataset.theme;
+        const price = btn.dataset.price;
+        modalTitle.textContent = theme;
+        modalPrice.textContent = price;
+        waOrderBtn.href = `https://wa.me/6280000000000?text=${encodeURIComponent(`Halo Kurogane Creative, saya mau pesan tema ${theme} (${price}).`)}`;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+    });
+
+    [closeModal, closeModalSecondary].forEach((el) => {
+      el?.addEventListener('click', () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+    });
+  </script>
 </body>
 </html>
